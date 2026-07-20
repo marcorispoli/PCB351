@@ -1,0 +1,16 @@
+Per la definizione degli isolamenti,
+la scheda va considerata come apparato 
+connesso ad un sistema che garantisce 2 MOOP
+di isolamento.
+
+Il progetto pertanto degli iosolamenti interni
+farà riferimento alla 60664-1 con i seguenti parametri:
+
+- VRMS = 600VDC
+- Sovratensione = 1kV
+- Sovratensione occasionale 800VDC
+- Grado di inquinamento = PD1 ( nessun materiale conduttivo o condensa)
+- Categoria di isolamento: Base
+
+-> Clearance = 0.2mm
+-> Creepage = 2mm
