@@ -1,0 +1,14 @@
+- SPESSORE SCHEDA: 2mm;
+- NUMERO STRATI: 4;
+-SOLDER MASK: VERDE;
+- Spessorer rame esterno: 70um;
+- Spessorer rame interno: 35um;
+
+Finitura superficiale PCB: ENIG. 
+Per le aree del solder mask aperte, si richiede il deposito di stagno 
+per agevolare la dissipazione di calore.
+
+SOLO PER  l'ASSEMBLAGGIO COMPONENTI
+Richiesto trattamento successivo all'assemblaggio di Conformal Coating conforme a IEC 60664-3 per il raggiungimento del grado di inquinamento PD1. 
+Escludere dal rivestimento i contatti dei connettori.
+
