@@ -566,7 +566,7 @@
   "pcbnew": {
     "last_paths": {
       "gencad": "",
-      "idf": "",
+      "idf": "../ESECUTIVI/IDF/NuovoInverter.emn",
       "netlist": "",
       "plot": "../ESECUTIVI/GERBER/",
       "pos_files": "",
