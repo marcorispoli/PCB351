@@ -1,0 +1,25 @@
+#;Qty;Reference;Value;Descrizione
+1;2;C1,C2;1uF;Film Capacitor PP - 850V, ICEL
+2;1;C3;0.068uF;Film Capacitor PP - 2000V, ICEL
+3;1;C4;0.68uF;Film Capacitor PP - 850V, ICEL
+4;1;D1;1N4148W;75V 0.15A Fast Switching Diode, SOD-123
+5;2;D2,D3;BYT230PIV800;Dual Diode, Isotop
+6;4;D4,D5,D6,D7;PSDP30120S1;1200 V, 30 A ultrafast high voltage diode
+7;4;D8,D9,D10,D11;STTH3012;1200 V, 30 A ultrafast high voltage diode
+8;9;DZ1,DZ2,DZ3,DZ4,DZ5,DZ6,DZ7,DZ8,DZ9;BZD27C15PWH;800mW Zener Diode,15V, SMF
+9;6;E15,E16,E17,E18,E19,E20;TestPoint;test point
+10;2;J1,J3;2x - 1703034 + Spacer 1904011;Ogni connettore si compone di: 2 X 1703034 + Spacer 1904011
+11;1;J2;39-29-6108;Molex Minifit JR
+12;1;L1;TF-139-L;Inductor (MET)
+13;5;MSFT2,MSFT3,MSFT4,MSFT5,Q5;IXFN38N100P;180A Id, 25V Vds, 0.8mOhm Rds, N-Channel MOSFET, DirectFET MX
+14;4;R10,R11,R32,R33;50K;Resistenza >1W, 2512
+15;1;R12;22K;Resistenza 0805 1/8W
+16;6;R13,R14,R15,R29,R30,R31;10R;Resistenza 1/8W, 0805
+17;1;R16;56K;Resistenza 1/8W, 0805
+18;5;R17,R25,R26,R27,R28;10K;Resistenza 1/8W, 0805
+19;1;R18;4R;Resistenza 1W, 2512
+20;2;R19,R20;NH05050R00FE02;Resistenza 50W Serie NH50
+21;4;R21,R22,R23,R24;2R2;Resistenza 1W, 2512
+22;2;T1,T5;TF-102-TT;Inductor (MET)
+23;1;T2;TF-140-T;Inductor (MET)
+24;2;T3,T4;TF-138-T;Trafo Gates (MET)
