@@ -49233,7 +49233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCB110:TF-138-T"
+		(property "Footprint" "MET:TF-138-T"
 			(at 378.46 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -51767,7 +51767,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCB110:TF-138-T"
+		(property "Footprint" "MET:TF-138-T"
 			(at 149.86 82.55 0)
 			(hide yes)
 			(show_name no)

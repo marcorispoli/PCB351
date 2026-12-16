@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 1.0,
-          "height": 2.0,
-          "width": 2.0
+          "height": 1.5,
+          "width": 1.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -72,7 +72,7 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
-          "copper_edge_clearance|110917500|164917500|586cc674-e199-4262-9b21-ff8c8d8879c8|0a606efa-8b3e-4781-a2b8-1d1845556269",
+          "copper_edge_clearance|108633060|168397422|eb81ee72-ddfe-4f7a-ae1f-ad4c970cf58e|0a606efa-8b3e-4781-a2b8-1d1845556269",
           ""
         ],
         [
@@ -183,7 +183,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.4,
